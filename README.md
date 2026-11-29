@@ -44,18 +44,6 @@ Only a portion of the event-window CSVs is included. The raw source files and th
 | [graphs/](graphs/) | Saved comparison figures |
 | [output.txt](output.txt) | Saved console output |
 
-## Usage
-
-Run the existing workflow from the repository root:
-
-```bash
-python -m pip install numpy pandas matplotlib
-python scripts/cleaner.py
-python main.py
-```
-
-The cleaning step writes the filtered catalogue and event-window CSVs. The analysis reads those windows and generates its graph. The original plotting path in `main.py` uses a Windows-style separator. These commands document the existing workflow; the saved figures can be inspected without running it.
-
 ## Data Sources
 
 - [NASA SOHO/LASCO CME Catalogue](https://cdaw.gsfc.nasa.gov/CME_list/UNIVERSAL_ver2/text_ver/)
