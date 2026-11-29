@@ -43,8 +43,3 @@ Only a portion of the event-window CSVs is included. The raw source files and th
 | [main.py](main.py) | Event matching, regression, correlation, and plotting |
 | [graphs/](graphs/) | Saved comparison figures |
 | [output.txt](output.txt) | Saved console output |
-
-## Data Sources
-
-- [NASA SOHO/LASCO CME Catalogue](https://cdaw.gsfc.nasa.gov/CME_list/UNIVERSAL_ver2/text_ver/)
-- [Oulu Cosmic Ray Station, University of Oulu / Sodankylä Geophysical Observatory](https://cosmicrays.oulu.fi/)
