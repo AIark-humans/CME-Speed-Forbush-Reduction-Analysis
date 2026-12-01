@@ -4,7 +4,7 @@ This project explores whether the speed of a coronal mass ejection (CME) is rela
 
 This repository contains the data I used, the data-manipulation programs, and the saved graphs and console output from the analysis.
 
-## Existing Results
+## Archived Exploratory Results
 
 The saved [console output](output.txt) reports a correlation coefficient of **r = 0.27** across **948 matched entries**, indicating a weak positive association between CME speed (km/s) and the reduction in neutron monitor counts (%). This association alone does not establish causation.
 
@@ -12,11 +12,9 @@ The saved [console output](output.txt) reports a correlation coefficient of **r 
 
 *The saved scatter plot compares CME speed with the percentage reduction in neutron-monitor counts.*
 
-![Saved CME speed versus Forbush reduction comparison for the stronger-event selection.](graphs/strong_speed_vs_forbush.png)
-
-*This second saved figure shows the stronger-event comparison. The event-selection threshold is set in `main.py`.*
-
 The saved figures and log reflect the selections used when they were generated; the checked-in `main.py` currently filters reductions below 1% or above 99.9%. The saved log includes reductions below 1%, so its correlation should not be read as the result of the current filter.
+
+The included event windows and current filter cover a different sample from the archived log. Multiple CMEs on the same calendar date can share a neutron-count window, so matched entries are not necessarily independent events.
 
 ## Methodology
 
