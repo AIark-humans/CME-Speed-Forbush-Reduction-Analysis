@@ -2,15 +2,17 @@
 
 This project explores whether the speed of a coronal mass ejection (CME) is related to the size of the temporary decrease in cosmic-ray intensity observed near Earth, known as a Forbush decrease. I compared CME speeds with changes in neutron monitor counts.
 
-This repository contains the data I used, the data-manipulation programs, and the saved graphs and console output from the analysis.
+The repository includes the source data, analysis scripts, saved figures, and console output.
 
-## Archived Exploratory Results
+## Archived exploratory results
 
 The saved [console output](output.txt) reports a correlation coefficient of **r = 0.27** across **948 matched entries**, indicating a weak positive association between CME speed (km/s) and the reduction in neutron monitor counts (%). This association alone does not establish causation.
 
-![CME speed plotted against Forbush reduction, with a fitted line.](graphs/all_speed_vs_forbush.png)
-
-*The saved scatter plot compares CME speed with the percentage reduction in neutron-monitor counts.*
+<p align="center">
+  <a href="graphs/all_speed_vs_forbush.png"><img src="graphs/all_speed_vs_forbush.png" alt="Scatter plot of CME speed versus Forbush decrease, with a fitted line" width="720"></a>
+  <br>
+  <em>CME speed versus the percentage reduction in neutron monitor counts.</em>
+</p>
 
 The saved figures and log reflect the selections used when they were generated; the checked-in `main.py` currently filters reductions below 1% or above 99.9%. The saved log includes reductions below 1%, so its correlation should not be read as the result of the current filter.
 
@@ -27,7 +29,7 @@ The workflow pairs CME data from NASA's SOHO/LASCO catalogue with neutron counts
 
 Only a portion of the event-window CSVs is included. The raw source files and the cleaning script are available for generating the remaining windows.
 
-## Repository Structure
+## Repository structure
 
 | File or folder | Purpose |
 | --- | --- |
