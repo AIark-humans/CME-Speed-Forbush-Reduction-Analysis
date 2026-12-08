@@ -9,7 +9,7 @@ The repository includes the source data, analysis scripts, saved figures, and co
 The saved [console output](output.txt) reports a correlation coefficient of **r = 0.27** across **948 matched entries**, indicating a weak positive association between CME speed (km/s) and the reduction in neutron monitor counts (%). This association alone does not establish causation.
 
 <p align="center">
-  <a href="graphs/all_speed_vs_forbush.png"><img src="graphs/all_speed_vs_forbush.png" alt="Scatter plot of CME speed versus Forbush decrease, with a fitted line" width="720"></a>
+  <a href="graphs/all_speed_vs_forbush.png"><img src="graphs/all_speed_vs_forbush.png" alt="Scatter plot of CME speed versus Forbush decrease, with a fitted line" width="640"></a>
   <br>
   <em>CME speed versus the percentage reduction in neutron monitor counts.</em>
 </p>

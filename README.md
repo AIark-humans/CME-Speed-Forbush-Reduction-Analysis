@@ -14,9 +14,13 @@ I matched CME speeds from the Solar and Heliospheric Observatory (SOHO) Large An
 
 The archived output reports a correlation of r = 0.27 across 948 matched entries.
 
-![CME speed versus Forbush decrease](https://github.com/AIark-humans/CME-Speed-Forbush-Reduction-Analysis/blob/main/graphs/all_speed_vs_forbush.png)
+<p align="center">
+  <img src="graphs/all_speed_vs_forbush.png" alt="CME speed versus Forbush decrease" width="640">
+</p>
 
-![Subset of the CME analysis](https://github.com/AIark-humans/CME-Speed-Forbush-Reduction-Analysis/blob/main/graphs/strong_speed_vs_forbush.png)
+<p align="center">
+  <img src="graphs/strong_speed_vs_forbush.png" alt="Subset of the CME analysis" width="640">
+</p>
 
 The current code uses different filters than the archived output, and multiple CMEs may share a neutron-count window. The archived correlation is exploratory, not evidence of causation.
 
