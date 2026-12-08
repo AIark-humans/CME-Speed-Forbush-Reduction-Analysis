@@ -1,6 +1,6 @@
 # Coronal Mass Ejection (CME) Speed and Forbush Decreases
 
-**Summary:** I compared coronal mass ejection (CME) speeds with decreases in cosmic-ray intensity near Earth. The archived analysis reported a weak positive correlation.
+**Summary:** I compared CME speeds with decreases in cosmic-ray intensity near Earth. The archived analysis reported a weak positive correlation.
 
 ## Problem
 
