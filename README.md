@@ -1,6 +1,6 @@
-# CME Speed and Forbush Decreases
+# Coronal Mass Ejection (CME) Speed and Forbush Decreases
 
-**TL;DR:** I compared coronal mass ejection (CME) speeds with decreases in cosmic-ray intensity near Earth. The archived analysis reported a weak positive correlation.
+**Summary:** I compared coronal mass ejection (CME) speeds with decreases in cosmic-ray intensity near Earth. The archived analysis reported a weak positive correlation.
 
 ## Problem
 
@@ -8,7 +8,7 @@ Do faster CMEs tend to correspond to larger Forbush decreases?
 
 ## What I did
 
-I matched CME speeds from the SOHO/LASCO catalogue with neutron monitor counts from Oulu, Finland. I estimated the normal count rate and compared it with the minimum count during each event window.
+I matched CME speeds from the Solar and Heliospheric Observatory (SOHO) Large Angle and Spectrometric Coronagraph (LASCO) catalogue with neutron monitor counts from Oulu, Finland. I estimated the normal count rate and compared it with the minimum count during each event window.
 
 ## Results
 
