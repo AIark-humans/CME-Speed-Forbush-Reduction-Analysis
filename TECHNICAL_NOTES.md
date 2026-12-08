@@ -1,4 +1,4 @@
-# CME Speed and Forbush Decreases
+# Coronal Mass Ejection (CME) Speed and Forbush Decreases
 
 This project explores whether the speed of a coronal mass ejection (CME) is related to the size of the temporary decrease in cosmic-ray intensity observed near Earth, known as a Forbush decrease. I compared CME speeds with changes in neutron monitor counts.
 
@@ -20,14 +20,14 @@ The included event windows and current filter cover a different sample from the 
 
 ## Methodology
 
-The workflow pairs CME data from NASA's SOHO/LASCO catalogue with neutron counts from the Oulu station in Finland.
+The workflow pairs CME data from the National Aeronautics and Space Administration (NASA) Solar and Heliospheric Observatory (SOHO) Large Angle and Spectrometric Coronagraph (LASCO) catalogue with neutron counts from the Oulu station in Finland.
 
 - `cleaner.py` filters the CME catalogue and extracts neutron-count windows from two days before each event through five days after it.
 - `forbush.py` uses the first 48 entries in each event window to estimate the normal count rate, then finds the minimum in the remaining entries.
 - The percentage reduction is calculated as `(normal rate - minimum rate) / normal rate × 100`.
 - `main.py` matches the event dates to CME speeds, applies its reduction filter, fits a line, and calculates the correlation coefficient and count-based error estimates.
 
-Only a portion of the event-window CSVs is included. The raw source files and the cleaning script are available for generating the remaining windows.
+Only a portion of the event-window comma-separated values (CSV) files is included. The raw source files and the cleaning script are available for generating the remaining windows.
 
 ## Repository structure
 
