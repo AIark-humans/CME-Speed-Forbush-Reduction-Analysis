@@ -14,9 +14,7 @@ The saved [console output](output.txt) reports a correlation coefficient of **r 
   <em>CME speed versus the percentage reduction in neutron monitor counts.</em>
 </p>
 
-The saved figures and log reflect the selections used when they were generated; the checked-in `main.py` currently filters reductions below 1% or above 99.9%. The saved log includes reductions below 1%, so its correlation should not be read as the result of the current filter.
-
-The included event windows and current filter cover a different sample from the archived log. Multiple CMEs on the same calendar date can share a neutron-count window, so matched entries are not necessarily independent events.
+The current `main.py` excludes reductions below 1% and above 99.9%. The archived log includes reductions below 1%, so applying the current filter changes the sample. Several CMEs on the same date can share a neutron-count window, which limits the independence of the matched entries.
 
 ## Methodology
 
